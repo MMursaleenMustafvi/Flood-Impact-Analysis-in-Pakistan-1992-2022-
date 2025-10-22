@@ -1,0 +1,21 @@
+,year,month,date,location,cause,deaths,property damages
+0,1992.0,sep,7.0,False,"Heavy rain,Landslide,Severe weather",2500.0,
+1,1995.0,july,,True,"Heavy rain,Severe weather(River Indus started flooding",586.4705882352941,
+2,2003.0,july,22.0,False,Heavy monsoon rainfall,484.0,"4,476 villages affected"
+3,2007.0,july-aug,,False,"Heavy rainfall,melting of glaciers",152.0,
+4,2009.0,july-aug,,False,Heavy rainfall,26.0,
+5,2010.0,july-aug,26.0,False,Heavy monsoon rainfall,2000.0,
+6,2011.0,aug-sep,11.0,False,Heavy rainfall,434.0,people and 1.2 million homes affected as well 1.7 million acres
+7,,,,True,,586.4705882352941,
+8,2012.0,sep,12.0,False,Heavy monsoon rains,455.0," thousands of homes destroyed, with thousands of acres of arable land affected"
+9,2013.0,aug,5.0,False,Heavy monsoon rains,1700.0,"66,000 people were affected by the rain and resulting floods,hundreds of houses collapsed"
+10,2014.0,sep,2.0,False,Torrential rainfall,280.0,"2,550 villages affected,80,000 people evaculated"
+11,2015.0,july,,False,Heavy monsoon rains,302.0,"101 injured,4517 houses damage,2276 villages effected"
+12,2016.0,march-may,,False,Heavy pre-monsoon rains,271.0,"279 people injured,2929 houses damaged"
+13,2016.0,june-sep,,False,Heavy monsoon rains,153.0,"113 injured,1452 houses damaged"
+14,2017.0,aug,28.0,False,Heavy monsoon rains,23.0,
+15,2018.0,july,3.0,False,Heavy monsoon rains,6.0,
+16,2019.0,feb,20.0,False,Heavy monsoon rains,140.0,300 people were displaced
+17,2020.0,aug,25.0,False,Heavy monsoon rains(due to poorly mantained drainage system,41.0,
+18,2021.0,july,28.0,False,Cloudburst,586.4705882352941, water entered the basement of houses and plazas
+19,2022.0,june,14.0,False,Heavy monsoon rains,1003.0,"5 Million+ missing people,670,000+ houses affected"
